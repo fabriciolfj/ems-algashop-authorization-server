@@ -6,6 +6,8 @@ spring:
           algashop-test-client:
             token:
               access-token-time-to-live: 15m
+              #access-token-format: self-contained #jwt
+              access-token-format: reference #opaco
             registration:
               client-id: algashop-test
               authorization-grant-types:
@@ -17,6 +19,8 @@ spring:
                 - products:read
                 - products:write
           algashop-ordering-service-client:
+            token:
+              access-token-format: self-contained
             registration:
               client-id: algashop-ordering-service
               authorization-grant-types:

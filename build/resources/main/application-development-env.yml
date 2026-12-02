@@ -4,6 +4,8 @@ spring:
       authorizationserver:
         client:
           algashop-test-client:
+            token:
+              access-token-time-to-live: 15m
             registration:
               client-id: algashop-test
               authorization-grant-types:

@@ -21,6 +21,6 @@ spring:
                 - client_credentials
               client-authentication-methods:
                 - client_secret_basic
-              client-secret: "{noop}secret123"
+              client-secret: "{noop};"
               scopes:
                 - products:read

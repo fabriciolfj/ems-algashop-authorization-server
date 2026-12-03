@@ -6,8 +6,8 @@ spring:
           algashop-test-client:
             token:
               access-token-time-to-live: 15m
-              #access-token-format: self-contained #jwt
-              access-token-format: reference #opaco
+              access-token-format: self-contained #jwt
+              #access-token-format: reference #opaco
             registration:
               client-id: algashop-test
               authorization-grant-types:
@@ -30,3 +30,4 @@ spring:
               client-secret: "{noop};"
               scopes:
                 - products:read
+        issuer: http://algashop-authorization-server:8081

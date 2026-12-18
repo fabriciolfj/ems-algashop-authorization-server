@@ -18,6 +18,9 @@ spring:
               scopes:
                 - products:read
                 - products:write
+                - products:stock:write
+                - categories:read
+                - categories:write
           algashop-ordering-service-client:
             token:
               access-token-format: self-contained
